@@ -1,1 +1,0 @@
-https://github.com/Akita85/P8-TODO-LIST/blob/master/JSDOCS/index.html
