@@ -15,25 +15,25 @@ Cela été dû à une faute de frappe dans la méthode : **Controller.prototype.
 Initialement, la méthode employée pour générer les ID pouvait introduire un conflit éventuel entre deux IDs identiques.
 La correction a été effectuée dans la méthode **Store.prototype.save**.
 > La méthode Date.now() me semble ici toute indiquée. La fonction retourne un chiffre unique correspondant au nombre de millisecondes écoulées depuis le 1er Janvier 1970 00:00:00. Cela à deux avantages, le premier étant que cela génère un identifiant unique au millième de seconde près et cela évite de créer une nouvelle boucle dans le code.
-`Store.prototype.save = function (updateData, callback, id) {
-		var data = JSON.parse(localStorage[this._dbName]);
-		var todos = data.todos;
-		callback = callback || function () {};
-		if (id) {
-			for (var i = 0; i < todos.length; i++) {
-				if (todos[i].id === id) {
-					for (var key in updateData) {
-						todos[i][key] = updateData[key];
-					}
-					break;
-				}
-			}
-			localStorage[this._dbName] = JSON.stringify(data);
-			callback.call(this, todos);
-		} else {
-			updateData.id = Date.now();
-			todos.push(updateData);
-			localStorage[this._dbName] = JSON.stringify(data);
-			callback.call(this, [updateData]);
-		}
-	};`
+``Store.prototype.save = function (updateData, callback, id) {`
+		`var data = JSON.parse(localStorage[this._dbName]);`
+		`var todos = data.todos;`
+		`callback = callback || function () {};`
+		`if (id) {`
+			`for (var i = 0; i < todos.length; i++) {`
+				`if (todos[i].id === id) {`
+					`for (var key in updateData) {`
+						`todos[i][key] = updateData[key];`
+					`}`
+					`break;`
+				`}`
+			`}`
+			`localStorage[this._dbName] = JSON.stringify(data);`
+			`callback.call(this, todos);`
+		`} else {`
+			`updateData.id = Date.now();`
+			`todos.push(updateData);`
+			`localStorage[this._dbName] = JSON.stringify(data);`
+			`callback.call(this, [updateData]);`
+		`}`
+	`};``
