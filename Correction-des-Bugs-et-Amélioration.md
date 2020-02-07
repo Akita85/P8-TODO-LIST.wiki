@@ -18,12 +18,7 @@ La correction a été effectuée dans la méthode **Store.prototype.save**.
 `Store.prototype.save = function (updateData, callback, id) {
 		var data = JSON.parse(localStorage[this._dbName]);
 		var todos = data.todos;
-
 		callback = callback || function () {};
-
-		/** 
-		 * Si un ID a été donné, trouve l’élément et met à jour chaque propriété
-		 */
 		if (id) {
 			for (var i = 0; i < todos.length; i++) {
 				if (todos[i].id === id) {
