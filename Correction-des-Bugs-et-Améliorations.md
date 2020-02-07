@@ -1,4 +1,4 @@
-# Correction des Bugs et Amélioration
+# Correction des Bugs et Améliorations
 
 ## I. Correction des BUGS
 
@@ -58,4 +58,11 @@ Dans la console de déboggage il y avait un message d'erreur qui concernait l'ab
 L'image du favicon a été ajoutée au projet et dans le code du fichier index.html.
 
 `<link rel="icon" href="fevicon.png" type="image/png">`
+
+### 5) Mention des ID supprimés dans console
+Il y avait une boucle forEach, qui contenait un console.log demandant l'affichage des ID des Todos supprimées. Une fois l'application opérationnelle, ce message n'est plus nécessaire. La boucle a été supprimée.
+> Fichier concerné : controller.js.
+> Fonction : Controller.prototype.removeItem.
+
+
 
