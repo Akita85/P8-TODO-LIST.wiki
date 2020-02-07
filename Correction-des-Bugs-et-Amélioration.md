@@ -8,5 +8,42 @@ Il était impossible d'ajouter une nouvelle tâche dans notre Todo List.
 Cela été dû à une faute de frappe dans la méthode : **Controller.prototype.addItem**
 ***
 
-`Controller.prototype.adddItem = function (title) {` est modifié comme ci-dessous
+`Controller.prototype.adddItem = function (title) {` est modifié comme ceci : 
 `Controller.prototype.addItem = function (title) {`
+
+### 2) Correction méthode de génération des ID dans store.js
+Initialement, la méthode employée pour générer les ID pouvait introduire un conflit éventuel entre deux IDs identiques.
+La correction a été effectuée dans la méthode **Store.prototype.save**.
+> La méthode Date.now() me semble ici toute indiquée. La fonction retourne un chiffre unique correspondant au nombre de millisecondes écoulées depuis le 1er Janvier 1970 00:00:00. Cela à deux avantages, le premier étant que cela génère un identifiant unique au millième de seconde près et cela évite de créer une nouvelle boucle dans le code.
+`Store.prototype.save = function (updateData, callback, id) {
+		var data = JSON.parse(localStorage[this._dbName]);
+		var todos = data.todos;
+
+		callback = callback || function () {};
+
+		/** 
+		 * Si un ID a été donné, trouve l’élément et met à jour chaque propriété
+		 */
+		if (id) {
+			for (var i = 0; i < todos.length; i++) {
+				if (todos[i].id === id) {
+					for (var key in updateData) {
+						todos[i][key] = updateData[key];
+					}
+					break;
+				}
+			}
+			localStorage[this._dbName] = JSON.stringify(data);
+			callback.call(this, todos);
+		} else {
+			
+			/** 
+			 * Génère et assigne un ID unique
+			 * @see https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Date/now 
+		 	*/
+			updateData.id = Date.now();
+			todos.push(updateData);
+			localStorage[this._dbName] = JSON.stringify(data);
+			callback.call(this, [updateData]);
+		}
+	};`
