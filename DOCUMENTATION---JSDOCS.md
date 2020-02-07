@@ -1,1 +1,1 @@
-[DOCUMENTATION TECHNIQUE](https://akita85.github.io/)
+Cliquez sur le lien ci-contre pour accéder à la documentation JSDOCS : [DOCUMENTATION TECHNIQUE](https://akita85.github.io/)
