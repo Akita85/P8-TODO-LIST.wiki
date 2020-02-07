@@ -53,4 +53,9 @@ La correction a été effectuée dans la méthode **Store.prototype.save**.
 En reprenant le projet, en l'ouvrant dans Safari, les checkbox s'affichaient correctement alors que dans google Chrome elles n'apparaissaient pas. 
 > Il a fallut modifier le fichier index.css du dossier todomvc-app-css en mettant à jour les url des background-images des selecteurs **.todo-list li .toggle + label** et **.todo-list li .toggle:checked + label**.
 
+### 4) Erreur 404 - Favicon
+Dans la console de déboggage il y avait un message d'erreur qui concernait l'absence d'un Favicon.
+L'image du favicon a été ajoutée au projet et dans le code du fichier index.html.
+
+`<link rel="icon" href="fevicon.png" type="image/png">`
 
