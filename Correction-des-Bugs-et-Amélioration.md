@@ -31,11 +31,6 @@ La correction a été effectuée dans la méthode **Store.prototype.save**.
 			localStorage[this._dbName] = JSON.stringify(data);
 			callback.call(this, todos);
 		} else {
-			
-			/** 
-			 * Génère et assigne un ID unique
-			 * @see https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Date/now 
-		 	*/
 			updateData.id = Date.now();
 			todos.push(updateData);
 			localStorage[this._dbName] = JSON.stringify(data);
