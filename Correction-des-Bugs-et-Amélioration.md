@@ -47,3 +47,10 @@ La correction a été effectuée dans la méthode **Store.prototype.save**.
 			callback.call(this, [updateData]);
 		}
 	};`
+
+### 3) Problème affichage Checkbox dans Google Chrome
+
+En reprenant le projet, en l'ouvrant dans Safari, les checkbox s'affichaient correctement alors que dans google Chrome elles n'apparaissaient pas. 
+> Il a fallut modifier le fichier index.css du dossier todomvc-app-css en mettant à jour les url des background-images des selecteurs **.todo-list li .toggle + label** et **.todo-list li .toggle:checked + label**.
+
+
