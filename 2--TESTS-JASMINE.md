@@ -18,9 +18,9 @@ Tous les tests de ce projet se trouvent dans le fichier suivant :  [ControllerSp
 # II. Tests supplémentaires : 
 
 
-1. [Test que le model renvoie bien une tâche active](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L99)
-2. [Test que le model renvoie bien une tâche complète](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L119)
-3. [Test que le bouton ClearCompleted ne s'affiche pas dans la View quand l'utilisateur est sur l'onglet des Todos actives](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L172)
-4. [Test que le bouton ClearCompleted s'affiche dans la View quand l'utilisateur est sur l'onglet Completed](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L186)
-5. [Test dans la View que l'onglet "Completed" est bien surligné quand l'utilisateur va sur cette page](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L219)
-6. [Test dans le model "toggle-All" que toutes les todos passent en statut Active](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L244)
+1. #L99 [Test que le model renvoie bien une tâche active](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L99)
+2. #L119 [Test que le model renvoie bien une tâche complète](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L119)
+3. #L171 [Test que le bouton ClearCompleted ne s'affiche pas dans la View quand l'utilisateur est sur l'onglet des Todos actives](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L172)
+4. #L186 [Test que le bouton ClearCompleted s'affiche dans la View quand l'utilisateur est sur l'onglet Completed](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L186)
+5. #L219 [Test dans la View que l'onglet "Completed" est bien surligné quand l'utilisateur va sur cette page](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L219)
+6. #L244 [Test dans le model "toggle-All" que toutes les todos passent en statut Active](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L244)
