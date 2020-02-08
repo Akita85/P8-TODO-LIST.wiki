@@ -18,77 +18,9 @@ Tous les tests de ce projet se trouvent dans le fichier suivant :  [ControllerSp
 # II. Tests supplémentaires : 
 
 
-it('should show completed entries to the model', function () {
-			// ADD TEST : MODEL
-			var todo = {title: 'my todo', completed: true};
-			setUpModel([todo]);
-		
-			subject.setView('#/completed');
-			// Vérifie que le Model renvoie bien une Todo ayant un filtre completed : True. Donc une Todo déclarée complète.
-			expect(model.read).toHaveBeenCalledWith({completed: true}, jasmine.any(Function));
-		});
-	});
-
-it('should show active entries to the model', function () {
-			// ADD TEST : MODEL
-			var todo = {title: 'my todo', completed: false};
-			setUpModel([todo]);
-		
-			subject.setView('#/active');
-			// Vérifie que le Model renvoie bien une Todo ayant un filtre completed : False. Donc une Todo toujours active.
-			expect(model.read).toHaveBeenCalledWith({completed: false}, jasmine.any(Function));
-		});
-
-it('Should not show the "clear completed" button when switching to active view', function () {
-		//ADD TEST
-		var todo = {id: 42, title: 'my todo', completed: true};
-		setUpModel([todo]);
-
-		// Simulation du passage sur la page active suite action utilisateur
-		subject.setView('#/active');
-		// Vérifie que le bouton clearCompleted est bien en "visible: false" et donc ne s'affiche pas. 
-		expect(view.render).toHaveBeenCalledWith('clearCompletedButton', {
-			completed: 1,
-			visible: false
-		});
-	});
-
-	it('Should show "clear completed" button when switching to completed view', function () {
-		//ADD TEST
-		var todo = {id: 42, title: 'my todo', completed: true};
-		setUpModel([todo]);
-
-		// Simulation du passage sur la page completed suite action utilisateur
-		subject.setView('#/completed');
-
-		// Vérifie que le bouton clearCompleted est bien en "visible: true" et donc qu'il s'affiche bien. 
-		expect(view.render).toHaveBeenCalledWith('clearCompletedButton', {
-			completed: 1,
-			visible: true
-		});
-	});
-
-it('should highlight "Completed" filter when switching to active view', function () {
-		// ADD TEST
-		setUpModel([]);
-
-		subject.setView('#/completed');
-		// Vérifie que le filtre Completed est surligné quand l'utilisateur est sur la View - page Completed.
-		expect(view.render).toHaveBeenCalledWith('setFilter', 'completed');
-	});
-
-
-it('should toggle all todos to active', function () {
-			// ADD TEST
-			var todos = [{id: 21, title: 'my todo', completed: true}, {id: 42, title: 'my todo 2', completed: true}] ;
-			setUpModel(todos);
-			subject.setView('');
-			
-			 // Vérifie que l'utilisateur passe les deux todos en statut active
-			view.trigger('toggleAll', {completed: false});
-			
-			// Vérifie que le model met à jour la todo 21 puis le 42 en completed: false suite à l'action de l'utilisateur
-			expect(model.update).toHaveBeenCalledWith(21, {completed: false}, jasmine.any(Function));
-			expect(model.update).toHaveBeenCalledWith(42, {completed: false}, jasmine.any(Function));
-			
-		});
+1. [Test que le model renvoie bien une tâche active](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L99)
+2. [Test que le model renvoie bien une tâche active](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L119)
+3. [Test que le bouton ClearCompleted ne s'affiche pas dans la View quand l'utilisateur est sur l'onglet des Todos active](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L172)
+4. [Test que le bouton ClearCompleted s'affiche dans la View quand l'utilisateur est sur l'onglet Completed](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L186)
+5. [Test dans la View que l'onglet "Completed" est bien surligné quand l'utilisateur va sur cette page](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L219)
+6. [Test dans le model "toggle-All" que toutes les todos passent en statut Active](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L244)
