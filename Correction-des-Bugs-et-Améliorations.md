@@ -126,7 +126,7 @@ a) Le sélecteur CSS **.todo-list li .toggle** était appelé une deuxième fois
 	`opacity: 0;`
 `}`
 
-b) Dans le selecteur .new-todo, .edit la propriété Border était chargée 2 fois avec 2 valeurs différentes. J'ai modifié cela également (cf. ligne 86-104).
+b) Dans le selecteur **.new-todo, .edit** la propriété Border était chargée 2 fois avec 2 valeurs différentes. J'ai modifié cela également (cf. ligne 86-104).
 
 ### 4) Amélioration du contraste
 
