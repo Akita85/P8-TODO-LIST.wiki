@@ -13,7 +13,7 @@ Tous les tests de ce projet se trouvent dans le fichier suivant :  [ControllerSp
 6. #229 Test le model quand on bascule tous les états des todos vers le statut completed	
 7. #259	Test la mise à jour de la View
 8. #275 Test le model lors de l'ajout d'une Todo
-9. #322 Test le model quand on supprime une Todo
+9. #322 Test le model quand on supprime une Todo [test](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L322)
 
 # II. Tests supplémentaires : 
 
