@@ -1,6 +1,6 @@
 Dans le cadre de ce projet, il fallait ajouter tous les tests unitaires et fonctionnels pertinents possibles. L'objectif étant de solidifier le projet. 
 
-J'ai utilisé la commande  npm install  pour installer tous les fichiers Jasmine.
+J'ai utilisé la commande  **npm install**  pour installer tous les fichiers Jasmine.
 Tous les tests de ce projet se trouvent dans le fichier suivant :  [ControllerSpec.js](https://github.com/Akita85/P8-TODO-LIST/blob/master/todo-list-app-principal%20FINAL/test/ControllerSpec.js).  
 
 # I. Tests demandés : 
