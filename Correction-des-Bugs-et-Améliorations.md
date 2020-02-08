@@ -71,7 +71,9 @@ Fonction : Controller.prototype.removeItem
 ### 1) Bouton ClearCompleted
 
 Il me semblait peu opportun, voir même source de problèmes, d'afficher le bouton ClearCompleted, lorsque l'utilisateur se trouve sur la page des Todos actives, sans visibilité sur les tâches complètes qu'il pourrait d'un clic effacer.
+
 Fichier concerné : Controller.js
+
 Fonction : Controller.prototype._updateCount
 
 `Controller.prototype._updateCount = function (activeRoute) {
