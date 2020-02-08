@@ -1,4 +1,3 @@
-# Correction des Bugs et Améliorations
 
 ## I. Correction des BUGS
 
