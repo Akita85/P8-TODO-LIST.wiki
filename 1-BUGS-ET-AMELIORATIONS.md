@@ -71,7 +71,7 @@ Fonction : Controller.prototype.removeItem
 
 Il me semblait peu opportun, voir même source de problèmes, d'afficher le bouton ClearCompleted, lorsque l'utilisateur se trouve sur la page des Todos actives, sans visibilité sur les tâches complètes qu'il pourrait d'un clic effacer.
 
-Ajout d'un paramètre (activeRoute) dans la fonction concernée et d'une condition dans le **self.view.render** : activeRoute != "Active"
+Ajout d'un paramètre (activeRoute) dans la fonction concernée et d'une condition dans le **self.view.rendern -'clearCompletedButton'** : activeRoute != "Active"
 
 Fichier concerné : Controller.js
 
@@ -89,7 +89,7 @@ Fonction : Controller.prototype._updateCount
 
 ### 2) Méthode pour retirer les espaces blancs en début et fin de chaîne
 
-Afin de retirer les blancs en début et fin de chaîne une fois la modification du contenu d'une todo effectuée, il y avait deux boucles While qui entraient en jeu. Elles ont été remplacées par `title.trim()` / [String.prototype.trim()](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String/trim)
+Afin de retirer les blancs en début et fin de chaîne une fois la modification du contenu d'une todo effectuée, il y avait deux boucles While qui entraient en jeu. Elles ont été remplacées par `title.trim()` - [String.prototype.trim()](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String/trim)
 
 Fichier concerné : controller.js
 
