@@ -5,112 +5,15 @@ Tous les tests de ce projet se trouvent dans le fichier suivant :  [ControllerSp
 
 # I. Tests demandés : 
 
-`it('should show entries on start-up', function () {
-		// TODO: write test
-		let todo = [];
-		setUpModel(todo);
-		subject.setView('');
-		// Vérifie que la todo est appelée
-		expect(view.render).toHaveBeenCalledWith('showEntries', todo);
-	});`
-
-it('should show active entries', function () {
-			// TODO: write test
-			var todo = {title: 'my todo'};
-			setUpModel([todo]);
-			
-			subject.setView('#/active');
-			// Vérifie que la Todo active s'affiche bien dans la View.
-			expect(view.render).toHaveBeenCalledWith('showEntries', [todo]);
-		});
-		
-		
-
-		it('should show completed entries', function () {
-			// TODO: write test
-			var todo = {title: 'my todo'};
-			setUpModel([todo]);
-
-			subject.setView('#/completed');
-			// Vérifie que la Todo complète s'affiche bien dans la View.
-			expect(view.render).toHaveBeenCalledWith('showEntries', [todo]);
-		});
-
-		
-it('should highlight "All" filter by default', function () {
-		// TODO: write test
-		setUpModel([]);
-
-		subject.setView('');
-		// Vérifie que le filtre All est surligné quand l'utilisateur est sur la View par défaut.
-		expect(view.render).toHaveBeenCalledWith('setFilter', '');
-	});
-
-	it('should highlight "Active" filter when switching to active view', function () {
-		// TODO: write test
-		setUpModel([]);
-
-		subject.setView('#/active');
-		// Vérifie que le filtre Active est surligné quand l'utilisateur est sur la View - page Active.
-		expect(view.render).toHaveBeenCalledWith('setFilter', 'active');
-	});
-
-	
-		it('should toggle all todos to completed', function () {
-			// TODO: write test
-			var todos = [{id: 21, title: 'my todo', completed: false}, {id: 42, title: 'my todo 2', completed: false}] ;
-			setUpModel(todos);
-			subject.setView('');
-
-			 // Vérifie que l'utilisateur passe les deux todos en statut completed
-			view.trigger('toggleAll', {completed: true});
-			
-			// Vérifie que le model met à jour la todo 21 puis le 42 en completed: true suite à l'action de l'utilisateur
-			expect(model.update).toHaveBeenCalledWith(21, {completed: true}, jasmine.any(Function));
-			expect(model.update).toHaveBeenCalledWith(42, {completed: true}, jasmine.any(Function));
-			
-		});
-
-		
-
-		it('should update the view', function () {
-			// TODO: write test
-			var todos = [{id: 21, title: 'my todo', completed: false}, 
-			{id: 42, title: 'my todo 2', completed: false}] ;
-			setUpModel(todos);
-			subject.setView('');
-
-			// Passe les 2 todos en True : actives
-			view.trigger('toggleAll', {completed: true});
-
-			// Vérifie que la View renvoie une mise à jour du décompte d'items actifs ici égal à 2
-			expect(view.render).toHaveBeenCalledWith('updateElementCount', 2);
-		});
-	}); 
-
-it('should add a new todo to the model', function () {
-			// TODO: write test
-			setUpModel([]);
-			subject.setView('');
-
-			// Crée une nouvelle Todo avec pour titre 'a new todo'
-			view.trigger('newTodo', 'a new todo');
-			// Vérifie que le model prend bien en compte cette nouvelle création.
-			expect(model.create).toHaveBeenCalledWith('a new todo', jasmine.any(Function));
-		});
-
-it('should remove an entry from the model', function () {
-			// TODO: write test
-			var todo = {id: 42, title: 'my todo', completed: true};
-			setUpModel([todo]);
-
-			subject.setView('');
-			// Demande de suppression passée via la View sur la todo.
-			view.trigger('itemRemove', {id: 42});
-			// Vérifie que le model supprime bien la todo en question.
-			expect(model.remove).toHaveBeenCalledWith(42, jasmine.any(Function));
-		});
-
+1. #60 Test que la View affiche les tâches au démarrage
+2. #89 Test que la View affiche les tâches actives quand nous sommes sur la page #/active.
+3. #109 Test que la View affiche les tâches complètes quand nous sommes sur la page #/completed
+4. #201 Test dans la View que l'onglet "All" est bien surligné quand on est sur l'onglet par défaut		
+5. #210 Test dans la View que l'onglet "Active" est bien surligné quand l'utilisateur va sur cette page
+6. #229 Test le model quand on bascule tous les états des todos vers le statut completed	
+7. #259	Test la mise à jour de la View
+8. #275 Test le model lors de l'ajout d'une Todo
+9. #322 Test le model quand on supprime une Todo
 
 # II. Tests supplémentaires : 
 
