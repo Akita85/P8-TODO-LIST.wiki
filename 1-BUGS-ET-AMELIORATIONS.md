@@ -59,7 +59,7 @@ L'image du favicon a été ajoutée au projet et dans le code du fichier index.h
 `<link rel="icon" href="fevicon.png" type="image/png">`
 
 ### 5) Mention des ID des Todos supprimées dans console
-Il y avait une boucle forEach, qui contenait un console.log demandant l'affichage des ID des Todos supprimées. Une fois l'application opérationnelle, ce message n'était plus nécessaire. La boucle a été supprimée.
+Il y avait une boucle forEach, qui contenait un console.log demandant l'affichage des ID des Todos supprimées. Une fois l'application opérationnelle, ce message n'était plus nécessaire. La boucle a été supprimée ainsi que le console.log en question.
 
 Fichier concerné : controller.js
 
