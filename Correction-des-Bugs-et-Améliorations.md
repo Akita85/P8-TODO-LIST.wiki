@@ -130,7 +130,7 @@ b) Dans le selecteur .new-todo, .edit la propriété Border était chargée 2 fo
 
 ### 4) Amélioration du contraste
 
-J'ai modifié les propriétés couleurs du **titre <h1>** et du **footer <class="info">** de notre application dans le fichier index.css afin que ces éléments soient davantage visibles. 
+J'ai modifié les propriétés couleurs du **titre h1** et du **footer (.info)** de notre application dans le fichier index.css afin que ces éléments soient davantage visibles. 
 
 
 
