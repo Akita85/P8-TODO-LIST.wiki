@@ -59,14 +59,14 @@ L'image du favicon a été ajoutée au projet et dans le code du fichier index.h
 
 `<link rel="icon" href="fevicon.png" type="image/png">`
 
-### 5) Mention des ID supprimés dans console
+### 5) Mention des ID des Todos supprimées dans console
 Il y avait une boucle forEach, qui contenait un console.log demandant l'affichage des ID des Todos supprimées. Une fois l'application opérationnelle, ce message n'était plus nécessaire. La boucle a été supprimée.
 > Fichier concerné : controller.js
 > Fonction : Controller.prototype.removeItem
 
 ## II. Améliorations
 
-### 1) Méthode pour retirer les blancs en début et fin de chaîne
+### 1) Méthode pour retirer les espaces blancs en début et fin de chaîne
 Afin de retirer les blancs en début et fin de chaîne une fois la modification du contenu d'une todo effectuée, il y avait deux boucles While qui entraient en jeu. Elles ont été remplacées par `title.trim()` [String.prototype.trim()](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String/trim)
 > Fichier concerné : controller.js
 > Fonction : Controller.prototype.editItemSave
