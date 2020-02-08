@@ -5,15 +5,15 @@ Tous les tests de ce projet se trouvent dans le fichier suivant :  [ControllerSp
 
 # I. Tests demandés : 
 
-1. #60 Test que la View affiche les tâches au démarrage
-2. #89 Test que la View affiche les tâches actives quand nous sommes sur la page #/active.
-3. #109 Test que la View affiche les tâches complètes quand nous sommes sur la page #/completed
-4. #201 Test dans la View que l'onglet "All" est bien surligné quand on est sur l'onglet par défaut		
-5. #210 Test dans la View que l'onglet "Active" est bien surligné quand l'utilisateur va sur cette page
-6. #229 Test le model quand on bascule tous les états des todos vers le statut completed	
-7. #259	Test la mise à jour de la View
-8. #275 Test le model lors de l'ajout d'une Todo
-9. #322 Test le model quand on supprime une Todo [test](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L322)
+1. #60 [Test que la View affiche les tâches au démarrage](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L60)
+2. #89 [Test que la View affiche les tâches actives quand nous sommes sur la page #/active.](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L89)
+3. #109 [Test que la View affiche les tâches complètes quand nous sommes sur la page #/completed](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L109)
+4. #201 [Test dans la View que l'onglet "All" est bien surligné quand on est sur l'onglet par défaut](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L201)		
+5. #210 [Test dans la View que l'onglet "Active" est bien surligné quand l'utilisateur va sur cette page](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L210)
+6. #229 [Test le model quand on bascule tous les états des todos vers le statut completed](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L229)	
+7. #259	[Test la mise à jour de la View](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L259)
+8. #275 [Test le model lors de l'ajout d'une Todo](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L275)
+9. #322 [Test le model quand on supprime une Todo](https://github.com/Akita85/P8-TODO-LIST/blob/0553e5f8319c0d582d2cec067a8b9dabc2d55d71/todo-list-app-principal%20FINAL/test/ControllerSpec.js#L322) 
 
 # II. Tests supplémentaires : 
 
