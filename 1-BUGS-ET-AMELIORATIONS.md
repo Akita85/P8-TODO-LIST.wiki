@@ -71,7 +71,7 @@ b) [Ligne 20](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca455
 
 ### 4) Améliorations code fichier CSS
 
-Fichier concerné : index.CSS
+Fichier concerné : **index.CSS**
 
 a) Le sélecteur CSS **.todo-list li .toggle** était appelé une deuxième fois pour indiquer l'opacité. J'ai tout regroupé dans un seul.
 
@@ -90,11 +90,11 @@ a) Le sélecteur CSS **.todo-list li .toggle** était appelé une deuxième fois
 	`opacity: 0;`
 `}`
 
-b) Dans le selecteur **.new-todo, .edit** la propriété Border était chargée 2 fois avec 2 valeurs différentes. J'ai modifié cela également (cf. ligne 86-104).
+b) Dans le selecteur **.new-todo, .edit** la propriété **Border** était chargée 2 fois avec 2 valeurs différentes. J'ai modifié cela également (**cf. lignes 86-104**).
 
 ### 4) Amélioration du contraste
 
-J'ai modifié les propriétés couleurs du **titre h1** et du **footer (.info)** de notre application dans le fichier index.css afin que ces éléments soient davantage visibles. 
+J'ai modifié les propriétés couleurs du **titre h1** et du **footer (.info)** de notre application dans le fichier **index.css** afin que ces éléments soient davantage visibles. 
 
 
 
