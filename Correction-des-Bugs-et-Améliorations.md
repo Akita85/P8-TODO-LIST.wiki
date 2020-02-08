@@ -61,15 +61,30 @@ L'image du favicon a été ajoutée au projet et dans le code du fichier index.h
 
 ### 5) Mention des ID des Todos supprimées dans console
 Il y avait une boucle forEach, qui contenait un console.log demandant l'affichage des ID des Todos supprimées. Une fois l'application opérationnelle, ce message n'était plus nécessaire. La boucle a été supprimée.
-> Fichier concerné : controller.js
-> Fonction : Controller.prototype.removeItem
+
+Fichier concerné : controller.js
+
+Fonction : Controller.prototype.removeItem
 
 ## II. Améliorations
 
 ### 1) Méthode pour retirer les espaces blancs en début et fin de chaîne
-Afin de retirer les blancs en début et fin de chaîne une fois la modification du contenu d'une todo effectuée, il y avait deux boucles While qui entraient en jeu. Elles ont été remplacées par `title.trim()` [String.prototype.trim()](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String/trim)
-> Fichier concerné : controller.js
-> Fonction : Controller.prototype.editItemSave
+Afin de retirer les blancs en début et fin de chaîne une fois la modification du contenu d'une todo effectuée, il y avait deux boucles While qui entraient en jeu. Elles ont été remplacées par `title.trim()` / [String.prototype.trim()](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String/trim)
+
+Fichier concerné : controller.js
+
+Fonction : Controller.prototype.editItemSave
+
+### 2) Améliorations code fichier HTML
+
+ligne 7-8 : ajout de méta données "description". Cette balise est importante en SEO.
+
+`<meta name="description" content="Application Todo-List, Todos, pour mieux vous organiser">`
+
+ligne 20 : Il manquait l'ID à l'élément input du toggle-all, permettant de faire le lien avec le label  [(input et label)](https://developer.mozilla.org/fr/docs/Web/HTML/Element/label).
+
+`<input class="toggle-all" id="toggle-all" type="checkbox">
+<label for="toggle-all">Mark all as complete</label>`
 
 
 
