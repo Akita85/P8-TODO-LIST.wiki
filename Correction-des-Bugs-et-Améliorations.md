@@ -68,23 +68,65 @@ Fonction : Controller.prototype.removeItem
 
 ## II. Améliorations
 
-### 1) Méthode pour retirer les espaces blancs en début et fin de chaîne
+### 1) Bouton ClearCompleted
+
+Il me semblait peu opportun, voir même source de problèmes, d'afficher le bouton ClearCompleted, lorsque l'utilisateur se trouve sur la page des Todos actives, sans visibilité sur les tâches complètes qu'il pourrait d'un clic effacer.
+Fichier concerné : Controller.js
+Fonction : Controller.prototype._updateCount
+
+`Controller.prototype._updateCount = function (activeRoute) {
+		var self = this;
+		self.model.getCount(function (todos) {
+			self.view.render('updateElementCount', todos.active);
+			self.view.render('clearCompletedButton', {
+				completed: todos.completed,
+				visible: todos.completed > 0 &&
+				activeRoute != "Active"
+			});`
+
+### 2) Méthode pour retirer les espaces blancs en début et fin de chaîne
+
 Afin de retirer les blancs en début et fin de chaîne une fois la modification du contenu d'une todo effectuée, il y avait deux boucles While qui entraient en jeu. Elles ont été remplacées par `title.trim()` / [String.prototype.trim()](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String/trim)
 
 Fichier concerné : controller.js
 
 Fonction : Controller.prototype.editItemSave
 
-### 2) Améliorations code fichier HTML
+### 3) Améliorations code fichier HTML
 
-ligne 7-8 : ajout de méta données "description". Cette balise est importante en SEO.
+a) ligne 7-8 : ajout de méta données "description". Cette balise est importante en SEO.
 
 `<meta name="description" content="Application Todo-List, Todos, pour mieux vous organiser">`
 
-ligne 20 : Il manquait l'ID à l'élément input du toggle-all, permettant de faire le lien avec le label  [(input et label)](https://developer.mozilla.org/fr/docs/Web/HTML/Element/label).
+b) ligne 20 : Il manquait l'ID à l'élément input du toggle-all, permettant de faire le lien avec le label  [(input et label)](https://developer.mozilla.org/fr/docs/Web/HTML/Element/label).
 
 `<input class="toggle-all" id="toggle-all" type="checkbox">
 <label for="toggle-all">Mark all as complete</label>`
+
+### 4) Améliorations code fichier CSS
+
+Fichier concerné : index.CSS
+
+a) Le sélecteur CSS **.todo-list li .toggle** était appelé une deuxième fois pour indiquer l'opacité. J'ai tout regroupé dans un seul.
+
+`.todo-list li .toggle {`
+	`text-align: center;`
+	`width: 40px;`
+	`/* auto, since non-WebKit browsers doesn't support input styling */`
+	`height: auto;`
+	`position: absolute;`
+	`top: 0;`
+	`bottom: 0;`
+	`margin: auto 0;`
+	`border: none; /* Mobile Safari */`
+	`-webkit-appearance: none;`
+	`appearance: none;`
+	`opacity: 0;`
+`}`
+
+b) Dans le selecteur .new-todo, .edit la propriété Border était chargée 2 fois avec 2 valeurs différentes. J'ai modifié cela également (cf. ligne 86-104).
+
+
 
 
 
