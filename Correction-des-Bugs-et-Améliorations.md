@@ -128,9 +128,9 @@ a) Le sélecteur CSS **.todo-list li .toggle** était appelé une deuxième fois
 
 b) Dans le selecteur .new-todo, .edit la propriété Border était chargée 2 fois avec 2 valeurs différentes. J'ai modifié cela également (cf. ligne 86-104).
 
-### 4) Améliorations du contraste
+### 4) Amélioration du contraste
 
-J'ai modifié les couleurs du titre h1 et du footer de notre application dans le fichier index.css afin que ces éléments soient davantage visibles. 
+J'ai modifié les propriétés couleurs du **titre <h1>** et du **footer <class="info">** de notre application dans le fichier index.css afin que ces éléments soient davantage visibles. 
 
 
 
