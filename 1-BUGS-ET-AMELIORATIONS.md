@@ -30,13 +30,6 @@ L'image du favicon a été ajoutée au projet et dans le code du fichier [index.
 
 `<link rel="icon" href="fevicon.png" type="image/png">`
 
-### 5) Mention des ID des Todos supprimées dans console
-
-Il y avait une boucle forEach, qui contenait un console.log() demandant l'affichage des ID des Todos supprimées. Une fois l'application opérationnelle, ce message n'était plus nécessaire. La boucle a été supprimée ainsi que le console.log() en question.
-
-Fichier concerné : **controller.js**
-
-Fonction : **[Controller.prototype.removeItem](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/js/controller.js#L173)**
 
 ## II. Améliorations
 
@@ -50,7 +43,16 @@ Fichier concerné : **Controller.js**
 
 Fonction : **[Controller.prototype._updateCount](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/js/controller.js#L248)**
 
-### 2) Méthode pour retirer les espaces blancs en début et fin de chaîne
+### 2) Mention des ID des Todos supprimées dans console
+
+Il y avait une boucle forEach, qui contenait un console.log() demandant l'affichage des ID des Todos supprimées. Une fois l'application opérationnelle, ce message n'était plus nécessaire. La boucle a été supprimée ainsi que le console.log() en question.
+
+Fichier concerné : **controller.js**
+
+Fonction : **[Controller.prototype.removeItem](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/js/controller.js#L173)**
+
+
+### 3) Méthode pour retirer les espaces blancs en début et fin de chaîne
 
 Afin de retirer les blancs en début et fin de chaîne une fois la modification du contenu d'une todo effectuée, il y avait deux boucles While qui entraient en jeu. Elles ont été remplacées par `title.trim()` - [String.prototype.trim()](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/String/trim)
 
@@ -58,7 +60,7 @@ Fichier concerné : **controller.js**
 
 Fonction : **[Controller.prototype.editItemSave](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/js/controller.js#L140)**
 
-### 3) Améliorations code fichier HTML
+### 4) Améliorations code fichier HTML
 
 a) [Ligne 7-8](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/index.html#L7) : ajout de méta données "description". Cette balise est importante en SEO.
 
@@ -69,7 +71,7 @@ b) [Ligne 20](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca455
 `<input class="toggle-all" id="toggle-all" type="checkbox">
 <label for="toggle-all">Mark all as complete</label>`
 
-### 4) Améliorations code fichier CSS
+### 5) Améliorations code fichier CSS
 
 Fichier concerné : **index.CSS**
 
@@ -92,7 +94,7 @@ a) Le sélecteur CSS **.todo-list li .toggle** était appelé une deuxième fois
 
 b) Dans le selecteur **.new-todo, .edit** la propriété **Border** était chargée 2 fois avec 2 valeurs différentes. J'ai modifié cela également (**cf. lignes 86-104**).
 
-### 4) Amélioration du contraste
+### 6) Amélioration du contraste
 
 J'ai modifié les propriétés couleurs du **titre h1** et du **footer (.info)** de notre application dans le fichier **index.css** afin que ces éléments soient davantage visibles. 
 
