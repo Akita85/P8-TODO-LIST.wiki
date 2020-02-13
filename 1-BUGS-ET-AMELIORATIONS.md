@@ -60,7 +60,20 @@ Fichier concerné : **controller.js**
 
 Fonction : **[Controller.prototype.editItemSave](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/js/controller.js#L140)**
 
-### 4) Améliorations code fichier HTML
+### 4) Suppression d'une boucle For dans fichier Store.js
+
+Fichier concerné : store.js
+Fonction : **[Store.prototype.remove](https://github.com/Akita85/P8-TODO-LIST/blob/5bbd3e6a8b2a4a013c2cf8033e006ad9f7e5b279/todo-list-app-principal%20FINAL/js/store.js#L118)**
+
+Dans cette fonction, il y avait une boucle For redondante et sans réelle pertinence dans le code (cf.ci-dessous). Je l'ai retiré : 
+
+`for (var i = 0; i < todos.length; i++) {
+			if (todos[i].id == id) {
+				`todoId = todos[i].id;
+			}
+		}`
+
+### 5) Améliorations code fichier HTML
 
 a) [Ligne 7-8](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/index.html#L7) : ajout de méta données "description". Cette balise est importante en SEO.
 
@@ -71,7 +84,7 @@ b) [Ligne 20](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca455
 `<input class="toggle-all" id="toggle-all" type="checkbox">
 <label for="toggle-all">Mark all as complete</label>`
 
-### 5) Améliorations code fichier CSS
+### 6) Améliorations code fichier CSS
 
 Fichier concerné : **index.CSS**
 
@@ -94,7 +107,7 @@ a) Le sélecteur CSS **.todo-list li .toggle** était appelé une deuxième fois
 
 b) Dans le selecteur **.new-todo, .edit** la propriété **Border** était chargée 2 fois avec 2 valeurs différentes. J'ai modifié cela également (**cf. lignes 86-104**).
 
-### 6) Amélioration du contraste
+### 7) Amélioration du contraste
 
 J'ai modifié les propriétés couleurs du **titre h1** et du **footer (.info)** de notre application dans le fichier **index.css** afin que ces éléments soient davantage visibles. 
 
