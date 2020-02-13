@@ -60,18 +60,19 @@ Fichier concerné : **controller.js**
 
 Fonction : **[Controller.prototype.editItemSave](https://github.com/Akita85/P8-TODO-LIST/blob/49a65939c1e85ec8ca4554499f3932d85a3e29ca/todo-list-app-principal%20FINAL/js/controller.js#L140)**
 
-### 4) Suppression d'une boucle For dans fichier Store.js
+### 4) Suppression d'une boucle For dans fichier store.js
 
-Fichier concerné : store.js
+Fichier concerné : **store.js**
+
 Fonction : **[Store.prototype.remove](https://github.com/Akita85/P8-TODO-LIST/blob/5bbd3e6a8b2a4a013c2cf8033e006ad9f7e5b279/todo-list-app-principal%20FINAL/js/store.js#L118)**
 
 Dans cette fonction, il y avait une boucle For redondante et sans réelle pertinence dans le code (cf.ci-dessous). Je l'ai retiré : 
 
 `for (var i = 0; i < todos.length; i++) {
-			if (todos[i].id == id) {
-				`todoId = todos[i].id;
-			}
-		}`
+   if (todos[i].id == id) {
+	todoId = todos[i].id;
+   }
+}`
 
 ### 5) Améliorations code fichier HTML
 
